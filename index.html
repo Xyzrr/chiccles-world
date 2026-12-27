@@ -13,12 +13,13 @@
     figure:nth-child(5n+2) { transform: rotate(2deg); }
     figure:nth-child(5n+3) { transform: rotate(-2deg); }
     figure:nth-child(5n+4) { transform: rotate(3deg); }
-    figure:nth-child(5) { transform: rotate(-3deg); }
+    figure:nth-child(5n) { transform: rotate(-3deg); }
     img { display: block; width: 100%; height: auto; border-radius: 1px; }
     figure::after { content: "♥"; display: block; text-align: center; color: #d69797; font: 14px/22px Georgia, serif; }
     @media (max-width: 700px) { .gallery { width: min(100% - 36px, 500px); grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; padding: 40px 0; } }
     @media (max-width: 340px) { .gallery { grid-template-columns: 1fr; width: min(100% - 48px, 260px); } }
-    @media (min-width: 341px) and (max-width: 700px) { figure:last-child { grid-column: 1 / -1; justify-self: center; width: calc((100% - 24px) / 2); } }
+    @media (min-width: 341px) and (max-width: 700px) { figure:last-child:nth-child(odd) { grid-column: 1 / -1; justify-self: center; width: calc((100% - 24px) / 2); } }
+    @media (min-width: 701px) { figure:last-child:nth-child(3n + 1) { grid-column: 2; } }
     </style>
   </head>
   <body>
@@ -32,6 +33,7 @@
     <figure><img src="panchita-bed.jpg" alt="Panchita resting on a bed"></figure>
     <figure><img src="panchita-carpet-2.jpg" alt="Panchita looking up from the carpet"></figure>
     <figure><img src="panchita-carpet-1.jpg" alt="Panchita lying on the carpet"></figure>
+      <figure><img src="panchita-sofa.jpg" alt="Panchita resting on the sofa"></figure>
     </main>
   </body>
 </html>
